@@ -11,18 +11,16 @@ import org.openqa.selenium.support.ui.Select;
 import org.testng.annotations.Test;
 
 public class Do {
-	
 	@Test
 	public void doTest()
 	{		
 		WebDriver driver= new ChromeDriver();
 		driver.get("https://www.flipkart.com/");
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(30));
-		driver.manage().window().maximize();
-		
-//	 Dimension size = driver.manage().window().getSize();
+		driver.manage().window().maximize();	
+	 Dimension size = driver.manage().window().getSize();
 //	 System.out.println(size.getHeight());
-//	 System.out.println(size.getWidth());
+	 System.out.println(size.getWidth());
 //	 
 //	 Dimension d = new Dimension(600, 800);
 //	 driver.manage().window().setSize(d);

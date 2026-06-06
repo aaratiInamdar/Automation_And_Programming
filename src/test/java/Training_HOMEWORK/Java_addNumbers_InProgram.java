@@ -1,9 +1,7 @@
 package Training_HOMEWORK;
 
 public class Java_addNumbers_InProgram {
-
-	public static void main(String[] args) {
-		
+	public static void main(String[] args) {	
 		String s="java is invented in 1992 and used in 2025";
 		int sum=0;
 		for(int i=0 ; i<s.length() ; i++)

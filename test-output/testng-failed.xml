@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="ShopsyApp.TranslateXpath">
+      <class name="Task.EYQuestSet">
         <methods>
-          <include name="amazojn"/>
+          <include name="task2"/>
         </methods>
-      </class> <!-- ShopsyApp.TranslateXpath -->
+      </class> <!-- Task.EYQuestSet -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

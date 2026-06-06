@@ -24,5 +24,4 @@ public class India_evoL_I {
 			System.out.print(" ");			
 		}		
 	}
-
 }
