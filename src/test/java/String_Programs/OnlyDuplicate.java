@@ -4,14 +4,9 @@ import java.util.LinkedHashMap;
 import java.util.Map.Entry;
 
 public class OnlyDuplicate {
-
 	public static void main(String[] args) {
-		
-		
-
 		String s ="shivansh";
 		LinkedHashMap<Character, Integer> map= new LinkedHashMap();
-		
 		for (int i=0 ; i<s.length() ; i++)
 		{
 			char ch=s.charAt(i);
@@ -22,8 +17,7 @@ public class OnlyDuplicate {
 			else {
 				map.put(ch, 1);
 			}
-		}
-		
+		}		
 		for(Entry<Character,Integer> hash:map.entrySet())
        {
 			if(hash.getValue()>1)
@@ -31,8 +25,5 @@ public class OnlyDuplicate {
 				System.out.println(hash.getKey());
 			}
        }
-
-
 	}
-
 }

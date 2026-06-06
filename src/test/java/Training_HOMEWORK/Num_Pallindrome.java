@@ -3,7 +3,6 @@ package Training_HOMEWORK;
 public class Num_Pallindrome {
 
 	public static void main(String[] args) {
-
 		int a = 121;
 		int orignal = a;
 		int rev = 0;

@@ -28,9 +28,10 @@ public class Flipkart_Takes_Screenshot {
 		WebElement fashionOpt = driver.findElement(By.xpath("//span[text()='Fashion']"));
 		String parentWindow = driver.getWindowHandle();
 		
-		act.moveToElement(fashionOpt).perform();
-		driver.findElement(By.linkText("Men's T-Shirts")).click();
-		driver.findElement(By.xpath("//a[text()='Pack of 3 Men Solid Round Neck Cotton Blend Multicolor ...']")).click();
+		fashionOpt.click();
+act.moveToElement(driver.findElement(By.xpath("//span[text()='Men']"))).perform();		
+		driver.findElement(By.xpath("//a[text()='T-Shirts']")).click();
+		driver.findElement(By.xpath("//a[text()='Men Solid Polo Neck Polyester Black T-Shirt']")).click();
 		Set<String> allId = driver.getWindowHandles();
 		 allId.remove(parentWindow);
 		for (String childId : allId) {

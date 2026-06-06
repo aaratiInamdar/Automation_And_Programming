@@ -15,13 +15,13 @@ public class MultiWindows {
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
 		driver.get("https://www.amazon.in/");
 		
-		driver.switchTo().newWindow(WindowType.WINDOW.WINDOW);		
+		driver.switchTo().newWindow(WindowType.TAB);		
 		driver.get("https://www.flipkart.com/");
 		
-		driver.switchTo().newWindow(WindowType.WINDOW.WINDOW);		
+		driver.switchTo().newWindow(WindowType.TAB);		
 		driver.get("https://www.myntra.com/");
 		
-		driver.switchTo().newWindow(WindowType.WINDOW.WINDOW);		
+		driver.switchTo().newWindow(WindowType.TAB);		
 		driver.get("https://www.shopsy.in/");
 		
 		Set<String> allId = driver.getWindowHandles();

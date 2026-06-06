@@ -16,8 +16,6 @@ public class HandleEnableButtons {
 		driver.switchTo().frame(0);
 		driver.get("https://www.amazon.in/");
 		List<WebElement> elements = driver.findElements(By.cssSelector("[type=\"button\"]"));
-		System.out.println(elements.size());
-		
-		
+		System.out.println(elements.size());	
 	}
 }
